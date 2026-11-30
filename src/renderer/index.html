@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>iShell</title>
+    <link rel="stylesheet" href="../../node_modules/@xterm/xterm/css/xterm.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header id="tabbar">
+      <div id="tabs" role="tablist"></div>
+      <button id="new-tab" type="button" title="新建标签 (Ctrl+T)">+</button>
+    </header>
+
+    <main id="workspace">
+      <div id="live-layer"></div>
+
+      <section id="page-layer" hidden>
+        <div class="page-paper" id="page-content"></div>
+        <div id="page-badge">历史页 · 只读</div>
+      </section>
+
+      <div id="pager">
+        <button id="prev-page" type="button" title="上一页 (PgUp)">‹</button>
+        <span id="page-indicator">第 1 / 1 页</span>
+        <button id="next-page" type="button" title="下一页 (PgDn)">›</button>
+      </div>
+    </main>
+
+    <footer id="statusbar">
+      <span id="status-shell">-</span>
+      <span id="status-integration">-</span>
+      <span id="status-size">-</span>
+      <span id="status-mode">本地</span>
+    </footer>
+
+    <script src="../../node_modules/@xterm/xterm/lib/xterm.js"></script>
+    <script src="../../node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
